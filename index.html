@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Sugar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="game-container" class="game-container is-hidden">
+        <header class="hud">
+            <div class="hud__title">
+                <h1>Sweet Sugar</h1>
+                <p>A pastel candy sky adventure is waiting for you.</p>
+            </div>
+            <div class="hud__stats">
+                <div class="stat">
+                    <span class="stat__label">Score</span>
+                    <span class="stat__value" id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__label">Balance</span>
+                    <span class="stat__value" id="balance">100</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__label">Multiplier</span>
+                    <span class="stat__value" id="multiplier">x1</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__label">Free Spins</span>
+                    <span class="stat__value" id="free-spins">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="message-banner" id="message-banner"></div>
+
+        <div class="board-region">
+            <div class="board-region__glow"></div>
+            <div class="board-region__transition board-region__transition--spin" aria-hidden="true"></div>
+            <div class="board-region__transition board-region__transition--bonus" aria-hidden="true"></div>
+            <div id="game-board" class="board"></div>
+        </div>
+
+        <section class="controls">
+            <div class="controls__buttons">
+                <button id="spin-button" class="btn btn--primary" disabled>Spin</button>
+                <button id="feature-buy-button" class="btn btn--secondary" disabled>Buy Bonus (100)</button>
+            </div>
+            <p class="controls__hint">
+                Symbols float on a 6x5 grid. Catch 8+ of a kind to pop them like candy and let new treats tumble in!
+            </p>
+        </section>
+
+        <section class="legend">
+            <div class="legend__group">
+                <h2>High Paying Fruit</h2>
+                <p>Banana - Grape - Watermelon - Cherry - Apple - Orange Slice</p>
+            </div>
+            <div class="legend__group">
+                <h2>Candy Surprises</h2>
+                <p>Blue, green, red, and purple squares keep the reels sweet and lively.</p>
+            </div>
+            <div class="legend__group">
+                <h2>Bonuses</h2>
+                <p>Lollipop = Scatter - Sugar Bomb = Multiplier (10x, 20x, 50x...)</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="start-screen" class="start-screen">
+        <div class="start-card">
+            <h1>Sweet Sugar</h1>
+            <p>Ready to step into a sugary fairy tale?</p>
+            <button id="start-button" class="btn btn--primary btn--large">Start Game</button>
+        </div>
+    </div>
+
+    <audio id="spin-sound" src="spin.mp3" preload="auto"></audio>
+    <audio id="win-sound" src="win.mp3" preload="auto"></audio>
+    <script src="script.js" defer></script>
+</body>
+</html>
